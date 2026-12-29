@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculatrice NPI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Titre principal -->
+        <h1>Calculette NPI en JS</h1>
+
+        <div class="content">
+            <!-- Division explicative -->
+            <div class="explications">
+                <h2>Comment utiliser ?</h2>
+                <p>
+                    Cette calculatrice utilise la notation polonaise inversée (NPI). Voici comment procéder :
+                </p>
+                <ul>
+                    <li>Séparez les nombres et les opérateurs par le symbole <strong>_</strong>.</li>
+                    <li>Exemple : <code>3_4_+</code> pour effectuer <code>3 + 4</code>.</li>
+                    <li>Appuyez sur les boutons pour insérer les valeurs et les opérateurs.</li>
+                    <li>Utilisez <strong>AC</strong> pour effacer et <strong>=</strong> pour calculer.</li>
+                </ul>
+                <p>
+                    Les opérateurs disponibles sont : <code>+</code>, <code>-</code>, <code>x</code>, <code>÷</code>, <code>^</code> (puissance), et <code>%</code> (modulo).
+                </p>
+            </div>
+
+            <!-- Calculatrice -->
+            <div id="CalcNPI">
+                <input id="ecran" readonly>
+                <div id="boutons">
+                    <button onclick="effacer()" class="operateur">AC</button>
+                    <button onclick="afficher('_')" class="operateur">_</button>
+                    <button onclick="calculer()" class="operateur">=</button>
+                    <button onclick="afficher('÷')" class="operateur">÷</button>
+
+                    <button onclick="afficher('7')">7</button>
+                    <button onclick="afficher('8')">8</button>
+                    <button onclick="afficher('9')">9</button>
+                    <button onclick="afficher('x')" class="operateur">x</button>
+
+                    <button onclick="afficher('4')">4</button>
+                    <button onclick="afficher('5')">5</button>
+                    <button onclick="afficher('6')">6</button>
+                    <button onclick="afficher('-')" class="operateur">-</button>
+
+                    <button onclick="afficher('1')">1</button>
+                    <button onclick="afficher('2')">2</button>
+                    <button onclick="afficher('3')">3</button>
+                    <button onclick="afficher('+')" class="operateur">+</button>
+
+                    <button onclick="afficher('0')">0</button>
+                    <button onclick="afficher('.')">.</button>
+                    <button onclick="afficher('%')" class="operateur">%</button>
+                    <button onclick="afficher('^')" class="operateur">^</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="home-button">
+        <a href="index.html"><img src="home.png" alt="Home"></a>
+    </div>
+
+    <script src="calculatrice_npi.js"></script>
+</body>
+
+</html>
